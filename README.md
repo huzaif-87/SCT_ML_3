@@ -2,6 +2,14 @@
 
 This project solves Task 03 of the internship assignment: Implementing a support vector machine (SVM) to classify images of cats and dogs.
 
+## Dataset
+
+The dataset used for this project is available on Kaggle.
+
+Download it here:
+
+https://www.kaggle.com/datasets/huzaifhussain/cat-and-dog-image-dataset-for-svm-classification
+
 ## Approach
 
 To achieve high accuracy and fast training times, we used a two-step approach:
